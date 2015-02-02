@@ -1,1 +1,0 @@
-[space ship construction set](http://opengameart.org/content/space-ship-construction-kit)
