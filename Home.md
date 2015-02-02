@@ -1,5 +1,5 @@
-Stabadabadartseite!
+Starting page...
 
-[Phaser repo](https://github.com/photonstorm/phaser)
-[[Assets|remote-assets]]
-[[Spielmechanik|mechanic]]
+[Phaser repository on GitHub](https://github.com/photonstorm/phaser)
+
+[[Game mechanics|mechanic]]
